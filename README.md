@@ -1,4 +1,4 @@
-# Nomada
+# Nomada.
 
 A travel and stays website template built with **Next.js 14 (App Router)**, **React 18**, **TypeScript**, **Tailwind CSS**, **GSAP (ScrollTrigger)**, **Three.js**, and **Lenis**.
 
